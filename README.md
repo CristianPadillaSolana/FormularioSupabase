@@ -1,3 +1,5 @@
+Video: https://github.com/user-attachments/assets/11fffbb1-783d-4077-b454-22fa6de5da8e
+
 # E2 - Formulario + BBDD Cloud (Supabase)
 
 Aplicacion Android desarrollada en Kotlin que implementa un formulario con validacion en tiempo real,
